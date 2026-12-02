@@ -1,6 +1,5 @@
 # SwiftCart Nigeria — E-commerce Sales & Operations Analysis
-
-A data analytics capstone project completed as part of the **Tech4Youth programme**. The project analyses SwiftCart Nigeria's 2025 e-commerce order data and presents business performance findings through an interactive Power BI report.
+The project analyses SwiftCart Nigeria's 2025 e-commerce order data and presents business performance findings through an interactive Power BI report.
 
 ## Project Overview
 
