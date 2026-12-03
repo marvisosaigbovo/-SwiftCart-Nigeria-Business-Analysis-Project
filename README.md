@@ -122,7 +122,7 @@ The dashboard highlights customer retention, purchasing patterns and geographica
 
 ### 3. Order & Delivery Operations
 
-![SwiftCart Order and Delivery Operations Dashboard](images/order_delivery_operations.jpg)
+![SwiftCart Order and Delivery Operations Dashboard](order_delivery_operations.jpg)
 
 **Dashboard Overview**
 
