@@ -64,7 +64,7 @@ The Power BI report contains three interactive dashboard pages, each focusing on
 
 ### 1. Executive Overview — Sales Performance
 
-![SwiftCart Executive Overview Dashboard](images/executive_overview.jpg)
+![SwiftCart Executive Overview Dashboard](executive_overview.jpg)
 
 **Dashboard Overview**
 
@@ -92,7 +92,7 @@ The dashboard helps identify the strongest product categories, leading products 
 
 ### 2. Customer & Market Analysis
 
-![SwiftCart Customer and Market Analysis Dashboard](images/customer_market_analysis.jpg)
+![SwiftCart Customer and Market Analysis Dashboard](customer_market_analysis.jpg)
 
 **Dashboard Overview**
 
