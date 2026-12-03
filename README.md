@@ -1,9 +1,10 @@
 # SwiftCart Nigeria — E-commerce Sales & Operations Analysis
-The project analyses SwiftCart Nigeria's 2025 e-commerce order data and presents business performance findings through an interactive Power BI report.
+
+An analysis of SwiftCart Nigeria's 2025 e-commerce order data, exploring sales performance, customer behaviour, geographical markets and delivery operations through an interactive Power BI report.
 
 ## Project Overview
 
-SwiftCart's order data was prepared and validated with Python, then analysed and visualised in Power BI. The work focuses on four connected business areas:
+This project examines SwiftCart Nigeria's e-commerce business performance across four key areas:
 
 - Sales and revenue performance
 - Customer purchasing behaviour
@@ -16,7 +17,7 @@ SwiftCart's order data was prepared and validated with Python, then analysed and
 
 ## Business Questions
 
-The analysis was designed to answer questions such as:
+The analysis was designed to answer the following questions:
 
 1. How much sales revenue and how many orders did SwiftCart record?
 2. How did sales change across the months of 2025?
@@ -34,84 +35,123 @@ The analysis was designed to answer questions such as:
 |---|---|
 | Python | Data inspection, cleaning, standardisation and validation |
 | Pandas | Tabular data preparation |
-| Jupyter Notebook | Documenting and running the data preparation workflow |
+| Jupyter Notebook | Documenting the data preparation workflow |
 | Power BI Desktop | Data modelling, measures, analysis and dashboard development |
 | DAX | Creating analytical measures in Power BI |
 
-> **Project Workflow Rule:** Python was used for cleaning, preparing and validating the raw data. Business analysis, measures and visualisations were developed in Power BI.
+**Project Workflow:** Python was used for cleaning, preparing and validating the raw data. Business analysis, measures and visualisations were developed in Power BI.
 
 ## Data Preparation
 
-The raw dataset contained 10,000 rows and 18 columns. The preparation workflow included:
+The raw dataset contained 10,000 rows and 18 columns.
 
-- Inspecting the dataset structure, data types and missing values.
+The preparation workflow included:
+
+- Inspecting dataset structure, data types and missing values.
 - Identifying and removing exact duplicate records.
 - Standardising date and categorical fields.
-- Handling inconsistent values in fields such as quantity, unit price and delivery days.
-- Checking order totals against recalculated expected order totals.
+- Handling inconsistent values in quantity, unit price and delivery days.
+- Checking recorded order totals against recalculated expected order totals.
 - Validating order statuses and returned flags.
 - Reviewing customer and product identifiers for consistency.
-- Exporting the prepared dataset for use in Power BI.
+- Exporting the prepared dataset for Power BI.
 
-After exact duplicate removal, the working dataset contained **9,900 rows**. The prepared output used for the Power BI stage is referred to in the project workflow as `Swiftcart_cleaned`.
+After exact duplicate removal, the working dataset contained **9,900 rows**. The prepared output is named `Swiftcart_cleaned`.
 
-## Power BI Report
+## Power BI Dashboard Report
 
-The Power BI report contains three pages.
+The Power BI report contains three interactive dashboard pages, each focusing on a different area of SwiftCart's business performance.
 
-### 1. Executive Overview
+### 1. Executive Overview — Sales Performance
 
-Provides a high-level view of sales and business performance.
+![SwiftCart Executive Overview Dashboard](images/executive_overview.jpg)
 
-**Includes:**
+**Dashboard Overview**
+
+This dashboard provides a high-level view of SwiftCart's sales and revenue performance throughout 2025.
+
+**Key Performance Indicators:**
+
 - Total Sales
 - Total Orders
 - Average Order Value
 - Total Customers
+
+**Visuals and Analysis:**
+
 - Monthly Sales Trend
 - Sales by Product Category
-- Top 5 Products
+- Top 5 Products by Sales
 - Sales by Channel
 
-**Purpose:** Help management monitor overall performance and identify the leading products, categories and sales channels.
+**Business Insights**
+
+The dashboard helps identify the strongest product categories, leading products and sales channels. It also shows how sales performance changes throughout the year.
+
+**Business Value:** Helps management monitor revenue performance, recognise successful products and identify opportunities to improve sales.
 
 ### 2. Customer & Market Analysis
 
-Explores customer purchasing behaviour and geographic sales performance.
+![SwiftCart Customer and Market Analysis Dashboard](images/customer_market_analysis.jpg)
 
-**Includes:**
+**Dashboard Overview**
+
+This dashboard examines customer purchasing behaviour and geographical sales performance.
+
+**Key Performance Indicators:**
+
 - Valid Customers
 - Repeat Customers
 - One-time Customers
 - Average Orders per Customer
+
+**Visuals and Analysis:**
+
 - Top 5 Customers by Sales
 - Customer Purchasing Frequency
 - Total Sales by State
 - Total Orders by Payment Method
 - Total Sales by City
+- Customer Type Distribution
 
-**Purpose:** Understand customer purchase frequency, identify high-value customers and compare market performance across locations and payment methods.
+**Business Insights**
+
+The dashboard highlights customer retention, purchasing patterns and geographical sales performance. It helps identify valuable customers, understand repeat purchasing behaviour and recognise locations contributing strongly to revenue.
+
+**Business Value:** Helps management understand customer loyalty, identify important markets and develop better customer retention strategies.
 
 ### 3. Order & Delivery Operations
 
-Examines order outcomes and delivery performance.
+![SwiftCart Order and Delivery Operations Dashboard](images/order_delivery_operations.jpg)
 
-**Includes:**
+**Dashboard Overview**
+
+This dashboard examines order fulfilment outcomes and delivery performance across SwiftCart's operating locations.
+
+**Key Performance Indicators:**
+
 - Total Orders
 - Delivered Orders
 - Pending Orders
 - Returned Orders
 - Cancelled Orders
+
+**Visuals and Analysis:**
+
 - Order Status Distribution
 - Average Promised vs Actual Delivery Days by State
 - Average Delivery Delay by City
 - Average Delivery Delay by State
 
-**Purpose:** Monitor fulfilment outcomes, compare actual delivery time with promised delivery time and identify locations that may need operational attention.
+**Business Insights**
+
+The dashboard helps management monitor completed and unresolved orders, compare actual delivery duration with promised delivery duration and identify locations requiring operational attention.
+
+**Business Value:** Helps improve order fulfilment, monitor delivery performance and identify areas where operational improvements may be needed.
 
 ## Selected Dashboard Findings
 
-The following figures are displayed in the supplied Power BI dashboard export:
+The following figures are reported in the Power BI dashboard:
 
 | Metric | Reported Result |
 |---|---:|
@@ -127,40 +167,64 @@ The following figures are displayed in the supplied Power BI dashboard export:
 | Returned Orders | 856 (8.65%) |
 | Pending Orders | 386 |
 
-Other dashboard observations:
+### Other Key Findings
 
-- **Electronics** is the highest-sales product category, at approximately ₦525M.
-- **Marketplace** is the highest-sales channel, at approximately ₦350.05M.
-- **Lagos** is the highest-sales state, at approximately ₦162.65M.
-- **Ogbomoso** has the highest displayed average delivery delay by city, at approximately 0.31 days.
-- **Kano** has the highest displayed average delivery delay by state, at approximately 0.11 days.
+- **Electronics** recorded the highest category sales at approximately ₦525M.
+- **Marketplace** was the leading sales channel at approximately ₦350.05M.
+- **Lagos** recorded the highest state sales at approximately ₦162.65M.
+- **Ogbomoso** recorded the highest displayed average delivery delay by city at approximately 0.31 days.
+- **Kano** recorded the highest displayed average delivery delay by state at approximately 0.11 days.
 
-These are descriptive results from the dashboard, not evidence that any one factor caused the outcomes.
+These findings describe patterns in the dashboard and do not establish the causes of the reported outcomes.
 
 ## Understanding Delivery Delay
 
-The delivery-delay analysis compares actual delivery duration with promised delivery duration:
+The delivery-delay analysis compares actual delivery duration with promised delivery duration.
 
-- A **positive** delay means the order took longer than promised on average.
-- A **negative** delay means the order was delivered faster than promised on average.
-- A value near **zero** means actual and promised delivery durations were close on average.
+- **Positive delay:** Orders took longer than promised on average.
+- **Negative delay:** Orders arrived earlier than promised on average.
+- **Zero delay:** Actual and promised delivery durations were equal on average.
 
-Average values can hide variation between individual orders. Order volume and on-time delivery rates should also be considered when investigating a location.
+Average values may hide differences between individual orders, so order volume and on-time delivery rates should also be considered.
 
+## Business Recommendations
 
-## How to Explore the Project
+Based on the dashboard findings, the following actions are recommended:
 
-1. Open the data-cleaning notebook in `notebooks/` to review the Python preparation workflow.
-2. Review the technical report for the data preparation and validation process.
-3. Open the Power BI file in `powerbi/` using Power BI Desktop.
-4. Use the three report pages to explore sales, customers, markets and delivery operations.
-5. Read the business report for the findings and management recommendations.
+1. **Maintain stock availability:** Prioritise products and categories generating strong sales.
+2. **Strengthen successful sales channels:** Build on the performance of leading channels.
+3. **Improve customer retention:** Encourage repeat purchases through relevant loyalty offers.
+4. **Reduce unresolved orders:** Investigate cancellations, returns and pending orders.
+5. **Improve delivery performance:** Give additional attention to locations recording higher average delivery delays.
+
+## Project Structure
+
+```text
+SwiftCart-Nigeria-Business-Analysis-Project/
+│
+├── images/
+│   ├── executive_overview.jpg
+│   ├── customer_market_analysis.jpg
+│   └── order_delivery_operations.jpg
+│
+├── README.md
+├── Swiftcart_Data_Cleaning.ipynb
+├── Swiftcart_cleaned.csv
+├── SwiftCart_Nigeria_Raw_Orders_10000.csv
+├── SwiftCart Nigeria Business Analysis.pbix
+├── SwiftCart_Technical_Report_Final.docx
+└── SwiftCart_Business_Report.docx
+```
 
 ## Key Deliverables
 
 - Python data-cleaning and validation notebook
-- Cleaned dataset export
-- Power BI dashboard (`.pbix`)
+- Cleaned dataset
+- Power BI dashboard report
 - Technical project report
 - Business performance report
-- Dashboard screenshots
+- Three dashboard images
+
+## Project Outcome
+
+The SwiftCart Nigeria project demonstrates how e-commerce order data can be used to understand business performance, identify opportunities, monitor operational challenges and support better management decisions.
